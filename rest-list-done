@@ -1,0 +1,9 @@
+curl -i -X GET http://127.0.0.1:5000/accounts
+HTTP/1.1 200 OK
+Server: gunicorn
+Date: Tue, 22 Dec 2026 00:12:00 GMT
+Connection: close
+Content-Type: application/json
+Content-Length: 109
+
+[{"address":"123 Main St.","date_joined":"2026-12-21","email":"john@doe.com","id":1,"name":"John Doe","phone_number":"555-1212"}]
